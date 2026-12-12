@@ -1,10 +1,1 @@
-ubuntu:24.04
-gpustack/gpustack-operator:v0.12.2
-gpustack/mirrored-higress-api-server:0.0.26
-gpustack/mirrored-higress-higress:2.1.9
-gpustack/mirrored-higress-pilot:2.1.9
-gpustack/mirrored-higress-gateway:2.1.9
-grafana/alloy:v1.22.0
-grafana/tempo:2.10.10
-rocm/dev-ubuntu-22.04:7.0.2
-node:22
+mailbyms/cloakbrowser-helper
